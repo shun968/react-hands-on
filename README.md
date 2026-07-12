@@ -1,6 +1,18 @@
 # react-hands-on
 A hands-on React tutorial repository to master the basics.
 
+## 動作確認環境
+
+このリポジトリのセットアップ手順は以下の環境で動作確認しています。
+
+| 項目 | 値 |
+|---|---|
+| OS | Ubuntu 26.04 LTS (Resolute Raccoon) |
+| アーキテクチャ | x86_64 |
+| CPU | AMD Ryzen 7 7735HS with Radeon Graphics |
+| メモリ | 25GiB |
+| モニタ | 5120x2880 (HDMI接続) |
+
 ## 環境設定
 
 開発を始める前に、以下のツールを導入してください。
