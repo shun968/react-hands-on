@@ -8,3 +8,16 @@ A hands-on React tutorial repository to master the basics.
 | No | Tool | Version | Installation | Description |
 |----|------|---------|--------------|-------------|
 | 1  | task | >=3.52.0 | [Install guide](https://taskfile.dev/docs/installation) | `Taskfile.yml` に定義されたタスクを実行するためのタスクランナー |
+| 2  | Node.js / npm | Node.js >=22 | [Install guide](https://nodejs.org/ja/download) | commitlintなど開発ツールの実行に使用 |
+| 3  | pnpm | Latest | [Install guide](https://pnpm.io/installation) | パッケージマネージャ |
+
+導入後、以下を実行してください。
+
+```bash
+npm install
+```
+
+`npm install` 実行時に`lefthook install`が自動実行され、commitメッセージ検証フックが有効化さる。各自で `npx lefthook install` 実行は不要。
+
+commitメッセージは `<type>(<scope>): <subject> (#<issue番号>)` 形式(1行)で記述してください。
+例: `feat: READMEに環境設定セクションを追加 (#5)`
