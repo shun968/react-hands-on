@@ -1,20 +1,20 @@
 ---
-name: Feature request
-about: Suggest an idea for this project
+name: 機能要望
+about: このプロジェクトへの新機能・改善案を提案する
 title: ''
 labels: ''
 assignees: ''
 
 ---
 
-**Is your feature request related to a problem? Please describe.**
-A clear and concise description of what the problem is. Ex. I'm always frustrated when [...]
+**この機能要望は何らかの問題に関連していますか？内容を説明してください**
+どのような問題があるか、具体的かつ簡潔に説明してください。例: 「〜のときにいつも不便を感じる」など
 
-**Describe the solution you'd like**
-A clear and concise description of what you want to happen.
+**望んでいる解決策を説明してください**
+実現してほしい内容を具体的かつ簡潔に説明してください。
 
-**Describe alternatives you've considered**
-A clear and concise description of any alternative solutions or features you've considered.
+**検討した代替案があれば説明してください**
+検討した他の解決策や機能があれば、具体的かつ簡潔に説明してください。
 
-**Additional context**
-Add any other context or screenshots about the feature request here.
+**その他の情報**
+その他、参考になる情報やスクリーンショットがあれば記載してください。
