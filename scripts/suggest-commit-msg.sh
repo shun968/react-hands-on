@@ -12,12 +12,13 @@ set -euo pipefail
 #     (Claude未使用のメンバーでもcommit自体は問題なく行える)
 
 MSG_FILE="$1"
-SOURCE="${2:-}"
 
-# SOURCEが空 = `git commit`のみでエディタが開くケース。
-# -m指定時は"message"、merge/squash/amend時はそれぞれ別の値が入るため、
-# それらのケースではAI提案を差し込まずスキップする。
-[ -z "${SOURCE}" ] || exit 0
+# lefthookはprepare-commit-msgフックの第2引数(コミットソース: message/template/merge/squash/commit)を
+# {2}プレースホルダーで渡せない(実測: 置換されず文字列"{2}"のまま渡ってくる)ため、
+# 代わりにメッセージファイルの中身を見て判定する。
+# -m/-F指定時やmerge/squash/amend時は、この時点で既にコメント行以外の実質的な内容が
+# 書き込まれているため、それを検出したらAI提案を差し込まずスキップする。
+grep -qvE '^[[:space:]]*(#|$)' "${MSG_FILE}" && exit 0
 
 # claude CLI未導入の場合は何もしない(通常通り空のエディタにフォールバック)
 command -v claude >/dev/null 2>&1 || exit 0
