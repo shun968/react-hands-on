@@ -6,7 +6,7 @@ pre-commit:
 prepare-commit-msg:
   jobs:
     - name: suggest-commit-msg
-      run: ./scripts/suggest-commit-msg.sh {1} {2}
+      run: ./scripts/suggest-commit-msg.sh {1}
 
 commit-msg:
   parallel: true
