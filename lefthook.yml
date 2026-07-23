@@ -3,6 +3,11 @@ pre-commit:
     - name: lint
       run: ./scripts/lint-projects.sh --staged-only
 
+prepare-commit-msg:
+  jobs:
+    - name: suggest-commit-msg
+      run: ./scripts/suggest-commit-msg.sh {1} {2}
+
 commit-msg:
   parallel: true
   jobs:
