@@ -85,3 +85,11 @@ tasks:
         fi
 
         echo "デフォルトのgithub setting完了"
+
+  lint:
+    desc: 各プロジェクト(package.jsonにlintスクリプトを持つ直下のディレクトリ)でlintを実行する
+    summary: |
+      tutorial/ など、package.jsonに"lint"スクリプトを持つ直下のディレクトリを自動検出してnpm run lintを実行する。
+      新しいプロジェクトディレクトリが増えても、package.jsonにlintスクリプトさえあれば自動的に対象になる。
+    cmds:
+      - ./scripts/lint-projects.sh
